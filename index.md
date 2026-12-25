@@ -1,9 +1,22 @@
 ---
 title: Home
 layout: home
+nav_exclude: true
 ---
 
---
+# Text of the Consultation Paper on Online Safety in India
+{: .no_toc }
+
+<details open markdown="block">
+  <summary>
+    Table of contents
+  </summary>
+  {: .text-delta }
+1. TOC
+{:toc}
+</details>
+
+---
 
 ## 1. CITIZENS NEED A VOICE AGAINST ONLINE HARMS
 
