@@ -492,11 +492,11 @@ serious harms and other harms is depicted below.
 Figure 1: Grievance redressal framework for Online Harms such as Online Child Abuse, Digital
 Arrest, Sextortion, Non-Consensual Intimate Images and Deepfakes.
 
-![Grievance redressal framework ]({{ "/assets/grievance-01.png" | relative_url }})
+![Grievance redressal framework ]({{ "/assets/grievance_01.png" | relative_url }})
 
 Figure 2: Grievance redressal framework for Harmful Online Activities
 
-![Grievance redressal framework for Harmful Online Activities]({{ "/assets/grievance-02.png" | relative_url }})
+![Grievance redressal framework for Harmful Online Activities]({{ "/assets/grievance_02.png" | relative_url }})
 
 ## 20. ONLINE SERVICE PROVIDERS
 
